@@ -39,6 +39,8 @@ tags: about
 
 # Skills
 
+現在は AI を活用したスタートアップマネジメント、開発チームPMが中心。
+
 * Development Management
 * iOS/Android App Development (Flutter + Firebase)
 * Ruyb on Rails
@@ -52,6 +54,8 @@ tags: about
 * Extreme Meeting
 
 * やれること・やってること
+  * AI を活用したマルチスタートアップ
+  * アジャイル開発 スクラムをオリジナルカスタマイズした手法にて開発チームをマネジメント
   * 小さいチームでスピード感のある開発を行う開発マネジメント toB、新規プロダクト開発にて
   * スタートアップのアプローチを最小コストで小さく試しながら確実な成長を作る枠組みを見つける試み
   * インターネットバックボーン運用、インフラ、クラウド、API開発、フロントエンド開発、スマホアプリ開発まで行ってきた、レイヤーの幅の広さを生かした知見、経験
@@ -79,6 +83,7 @@ tags: about
 *   2010年6月 シリコンバレースタートアップ fluxflex, inc. の共同創業者、2012年1月末退任。
 *   2016年3月 「スポーツで世の中をより良く変える。」をコンセプトに 株式会社プレイヤーズファースト Players1st inc. 設立。スポーツ選手とファンをネット上でつなぎ「スポーツを支える」ためのアスリートファンディングサイト「P1st プレイヤーズファースト」をリリース。
 * 今までの知見と経験を形にした「[ひとりスタートアップ](/hitori-startup/)」を執筆
+* 2026年8月 PMとして25年以上の経験をまとめた「[信頼されるPMの技術と考え方](https://link.amazon/B08QOr5oD)」を執筆
 
 ## Topics
 
@@ -166,7 +171,11 @@ tags: about
 
 ### [執筆本 <i class="fa fa-book"></i> 紹介ページ](/books)
 
-[<img src="{{ site.url }}/images/static_pages/book_cover_your_startup.jpg" width="320" style="border: 2px #000 solid;" />][11]
+[<img src="/images/2026/08/20260807-book-pm.png" width="320" style="border: 2px #000 solid;" />][12]
+
+[信頼されるPMの技術と考え方][12] 2026.08.発行
+
+[<img src="/images/static_pages/book_cover_your_startup.jpg" width="320" style="border: 2px #000 solid;" />][11]
 
 [ひとりスタートアップ: 無理せず確実に成長するための実践ガイドブック][11] 2022.12.発行
 
@@ -213,3 +222,4 @@ SlideShare : [Hiro Fukami's All SlideShare][8]
  [8]: https://www.slideshare.net/d_sea/presentations
  [9]: https://instagram.com/d_sea
  [11]: https://amzn.to/3P3f6To
+ [12]: https://link.amazon/B08QOr5oD
