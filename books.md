@@ -13,7 +13,7 @@ image: /images/static_pages/book_cover_your_startup.jpg
 
 # 信頼されるPMの技術と考え方
 
-[<img src="{{ site.url }}/images/2026/08/20260807-book-pm.png" width="320" style="border: 2px #000 solid;" />][4]
+[<img src="/images/2026/08/20260807-book-pm.png" width="320" style="border: 2px #000 solid;" />][4]
 
 [信頼されるPMの技術と考え方 エンジニアと顧客に選ばれるPMは何を知り、どう動くか][4] 2026.08発行
 
@@ -31,7 +31,7 @@ PMとして25年以上、繰り返し目にしてきた「防げたはずの失�
 
 # ひとりスタートアップ
 
-[<img src="{{ site.url }}/images/static_pages/book_cover_your_startup.jpg" width="320" style="border: 2px #000 solid;" />][3]
+[<img src="/images/static_pages/book_cover_your_startup.jpg" width="320" style="border: 2px #000 solid;" />][3]
 
 [ひとりスタートアップ 無理せず確実に成長するための実践ガイドブック][3] 2022.12発行
 

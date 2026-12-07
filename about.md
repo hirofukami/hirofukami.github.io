@@ -171,11 +171,11 @@ tags: about
 
 ### [執筆本 <i class="fa fa-book"></i> 紹介ページ](/books)
 
-[<img src="{{ site.url }}/images/2026/08/20260807-book-pm.png" width="320" style="border: 2px #000 solid;" />][12]
+[<img src="/images/2026/08/20260807-book-pm.png" width="320" style="border: 2px #000 solid;" />][12]
 
 [信頼されるPMの技術と考え方][12] 2026.08.発行
 
-[<img src="{{ site.url }}/images/static_pages/book_cover_your_startup.jpg" width="320" style="border: 2px #000 solid;" />][11]
+[<img src="/images/static_pages/book_cover_your_startup.jpg" width="320" style="border: 2px #000 solid;" />][11]
 
 [ひとりスタートアップ: 無理せず確実に成長するための実践ガイドブック][11] 2022.12.発行
 
