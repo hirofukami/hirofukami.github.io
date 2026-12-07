@@ -3,12 +3,31 @@ layout: page
 title: 執筆本
 permalink: /books/
 tags:
+  - 信頼されるPMの技術と考え方
   - ひとりスタートアップ
   - WordPressプロフェッショナル養成読本
   - よくわかるAmazonEC2/S3入門
 description: 深海寛信の執筆本の紹介ページ
 image: /images/static_pages/book_cover_your_startup.jpg
 ---
+
+# 信頼されるPMの技術と考え方
+
+[<img src="{{ site.url }}/images/2026/08/20260807-book-pm.png" width="320" style="border: 2px #000 solid;" />][4]
+
+[信頼されるPMの技術と考え方 エンジニアと顧客に選ばれるPMは何を知り、どう動くか][4] 2026.08発行
+
+<span class="m1">
+    購入先
+</span>
+<a href="https://www.amazon.co.jp/dp/B0HD56L5M6" class="button button-blue mr1">
+    <i class="fab fa-amazon"></i>
+    <span class="m1">Amazon</span>
+</a>
+
+PMとして25年以上、繰り返し目にしてきた「防げたはずの失敗」をなくしたくて書いた本です。技術がわかるPMではなく、エンジニアからも顧客からも"信頼されるPM"になるための考え方をまとめました。
+
+[この本を書いた理由はこちら](/2026/08/07/book-kindle-pm/)
 
 # ひとりスタートアップ
 
@@ -192,3 +211,4 @@ image: /images/static_pages/book_cover_your_startup.jpg
 [1]: https://amzn.to/3H9CblH
 [2]: https://amzn.to/3Vztcyx
 [3]: https://amzn.to/3P1Szqj
+[4]: https://www.amazon.co.jp/dp/B0HD56L5M6
