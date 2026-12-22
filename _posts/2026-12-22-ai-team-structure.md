@@ -12,7 +12,10 @@ tags:
   - Perplexity
 comments: true
 description: AIにサービスづくりをおまかせしてみたが、仕組みが複雑になり結果も出ず、すべて捨ててやり直した。今は自分がCEOとして判断し、GeminiをCOO兼アドバイザー、Claude Codeをエンジニア、Perplexityを市場調査担当に置く体制で進めている。使ってみて分かった役割分担と課題、教訓をまとめる。
+image: /images/2026/12/20261222-ai-team-structure.png
 ---
+
+![AIにおまかせをやめて、自分がCEOになった。今のAI体制を紹介](/images/2026/12/20261222-ai-team-structure.png)
 
 AIを使って新しいサービスづくりを続けている。
 作ったサービスは [P1st Startup Showcase](https://showcase.p1st.app/) にまとめていて、4ヶ月で60個を作ったことは[プレスリリース](https://prtimes.com/main/html/rd/p/000000008.000027465.html)でも紹介している。
