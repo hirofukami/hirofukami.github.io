@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AIにおまかせをやめて、自分がCEOになった。今のAI体制はこうなっている。"
+title: "AIにおまかせをやめて、自分がCEOになった。今のAI体制を紹介"
 date: 2026-12-22
 categories: Business
 tags:
