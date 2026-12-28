@@ -9,7 +9,7 @@ tags: about
 
 **Business & Technology Entrepreneur**
 
-事業開発・技術経営・スタートアップ
+事業開発・技術経営・スタートアップ創業者
 
 Founder & CEO, Players1st, inc.
 
