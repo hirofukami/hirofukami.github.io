@@ -138,7 +138,7 @@ image: /images/static_pages/book_cover_your_startup.jpg
   「ひとりスタートアップ」の各メニューに対するお申込、質問、お問い合わせなどは以下のフォームよりご連絡ください。<br>
   また、「ひとりスタートアップ」に関する講演依頼も受け付けております。
 </p>
-<form action="https://formspree.io/f/xvoybpny" method="POST" class="form-stacked">
+<form action="https://formspree.io/f/mgaydezq" method="POST" class="form-stacked">
   <input type="text" name="name" id="full-name" class="form-control" placeholder="{{ site.text.contact.name }}" required="">
   <input type="email" name="email" id="email-address" class="form-control" placeholder="{{ site.text.contact.email }}" required="">
   <input type="text" name="company" id="company-name" class="form-control" placeholder="{{ site.text.contact.company }}">

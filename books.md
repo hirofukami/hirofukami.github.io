@@ -174,7 +174,7 @@ PMとして25年以上、繰り返し目にしてきた「防げたはずの失�
   <p class ="">
     本書「ひとりスタートアップ」に対するご意見・ご感想、誤植の申告は、以下のフォームよりご連絡ください。<br>また、「ひとりスタートアップ」に関する講演、レクチャー、コンサルティングの依頼も、以下のフォームにて受け付けております。
   </p>
-	<form action="https://formspree.io/f/xvoybpny" method="POST" class="form-stacked">
+	<form action="https://formspree.io/f/mgaydezq" method="POST" class="form-stacked">
 	  <input type="text" name="name" class="field-light" placeholder="{{ site.text.contact.name }}">
 	  <input type="text" name="email" class="field-light" placeholder="{{ site.text.contact.email }}">
 	  <input type="text" name="company" class="field-light" placeholder="{{ site.text.contact.company }}">
