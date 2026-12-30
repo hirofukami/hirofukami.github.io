@@ -20,7 +20,8 @@
 
 			<br>
 
-			Copyright &copy; {{ site.time | date: "%Y" }}
+			Copyright &copy; <span id="copyright-year">{{ site.time | date: "%Y" }}</span>
+			<script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
 			{% if site.author %}
 			    {{ site.author }}
 			{% else %}
